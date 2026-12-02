@@ -1,4 +1,4 @@
-### Hi there 🫡👋  - [Portfolio](https://portfolio-khadar.vercel.app/)
+### Hi there 🫡👋  - [Portfolio]([https://portfolio-khadar.vercel.app/](https://new-portfolio-three-rouge.vercel.app/))
 
 <!--
 **Khadarrr/khadarrr** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
@@ -14,4 +14,4 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
-👋 Welcome to my GitHub profile! I'm a student 🎓 with a love for coding, design and problem-solving. Here, I share my projects and experiments, exploring new things and finding creative solutions. 🚀  Feel free to explore my work and reach out with any questions or ideas. 😊
+👋 Welcome to my GitHub profile! 
