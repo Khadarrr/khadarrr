@@ -1,4 +1,4 @@
-### Hi there 🫡👋  - [Portfolio]([https://portfolio-khadar.vercel.app/](https://new-portfolio-three-rouge.vercel.app/))
+### Hi there 🫡👋  
 
 <!--
 **Khadarrr/khadarrr** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
